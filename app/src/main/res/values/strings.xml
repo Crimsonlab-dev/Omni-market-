@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OmniMarket</string>
+    <string name="app_subtitle">Global Financial Market Observer</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_markets">Markets</string>
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_news">News</string>
+    <string name="nav_ai">Omni AI</string>
+    <string name="nav_converter">Converter</string>
+    <string name="nav_paper_trade">OmniTrade Demo</string>
+    <string name="demo_mode_banner">DEMO MODE — Virtual Money Only</string>
+    <string name="observation_notice">Market observation and education only. Trading, buying, selling, brokerage, and personalized investment advice are not supported.</string>
+    <string name="ai_disclaimer">Omni AI provides educational market insights using retrieved quotes, news, and timestamps. It is not personalized financial advice.</string>
+    <string name="converter_disclaimer">Reference exchange rates only — informational use, not an executable FX trading quote.</string>
+    <string name="cd_app_logo">OmniMarket emblem</string>
+    <string name="cd_search">Search markets</string>
+    <string name="cd_refresh">Refresh market data</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add_watchlist">Add to watchlist</string>
+    <string name="cd_remove_watchlist">Remove from watchlist</string>
+    <string name="cd_move_up">Move item up</string>
+    <string name="cd_move_down">Move item down</string>
+    <string name="cd_swap_currencies">Swap currencies</string>
+    <string name="cd_send_prompt">Send question to Omni AI</string>
+    <string name="cd_clear_chat">Clear conversation</string>
+    <string name="cd_open_article">Open original article</string>
+    <string name="cd_paper_trade">Open OmniTrade Demo virtual trading</string>
+</resources>

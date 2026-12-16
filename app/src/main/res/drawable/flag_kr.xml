@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <group>
+        <clip-path android:pathData="M24,24m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M0,0h48v48h-48z" />
+        <!-- Taegeuk upper red half -->
+        <path
+            android:fillColor="#CD2E3A"
+            android:pathData="M14,24 A10,10 0 0,1 34,24 A5,5 0 0,1 24,24 A5,5 0 0,0 14,24 Z" />
+        <!-- Taegeuk lower blue half -->
+        <path
+            android:fillColor="#0047A0"
+            android:pathData="M34,24 A10,10 0 0,1 14,24 A5,5 0 0,1 24,24 A5,5 0 0,0 34,24 Z" />
+        <!-- Four black trigrams -->
+        <path
+            android:pathData="M7,14 L13,8 M9,16 L15,10 M11,18 L17,12"
+            android:strokeWidth="1.7"
+            android:strokeColor="#111111" />
+        <path
+            android:pathData="M35,8 L41,14 M33,10 L35.5,12.5 M36.5,13.5 L39,16 M31,12 L37,18"
+            android:strokeWidth="1.7"
+            android:strokeColor="#111111" />
+        <path
+            android:pathData="M7,34 L13,40 M9,32 L11.5,34.5 M12.5,35.5 L15,38 M11,30 L17,36"
+            android:strokeWidth="1.7"
+            android:strokeColor="#111111" />
+        <path
+            android:pathData="M31,36 L33.5,33.5 M34.5,32.5 L37,30 M33,38 L35.5,35.5 M36.5,34.5 L39,32 M35,40 L37.5,37.5 M38.5,36.5 L41,34"
+            android:strokeWidth="1.7"
+            android:strokeColor="#111111" />
+    </group>
+</vector>
